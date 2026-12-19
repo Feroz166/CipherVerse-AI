@@ -1,4 +1,6 @@
-# CipherVerse AI
+# CipherVerse-AI
+
+AI-Powered Unified Cryptography and Encryption Platform.
 
 CipherVerse AI is a full-stack web application built with a **React + Vite** frontend and a **Python Flask** backend.
 
